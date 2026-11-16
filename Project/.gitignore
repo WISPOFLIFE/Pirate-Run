@@ -1,0 +1,30 @@
+# Visual Studio caches / IntelliSense databases
+.vs/
+ipch/
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+
+# Build output
+Debug/
+Release/
+x64/
+*.tlog/
+*.obj
+*.pdb
+*.idb
+*.ilk
+*.exe
+*.log
+*.lastbuildstate
+
+# Redundant archives
+*.zip
+
+# OS / misc
+.DS_Store
+Thumbs.db
+UpgradeLog*.htm
